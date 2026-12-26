@@ -25,3 +25,8 @@ sky.addEventListener('click',e=>{
   firework(e.clientX-box.left,e.clientY-box.top);
 });
 [.6,.75,.85].forEach((x,i)=>setTimeout(()=>firework(sky.clientWidth*x,150+i%2*120),500+i*450));
+
+setInterval(()=>{
+  if(document.hidden)return;
+  firework(sky.clientWidth*(.45+Math.random()*.5),100+Math.random()*sky.clientHeight*.4);
+},2500);
