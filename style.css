@@ -53,3 +53,10 @@ header{padding-bottom:16rem}
 .stalls span{position:absolute;bottom:3.4rem;width:100%;text-align:center;font-size:1.7rem;line-height:1.2;white-space:nowrap;overflow:hidden}
 @media(min-width:800px){header #countdown{position:absolute;right:8vw;top:13rem;margin:0;font-size:2.6rem;padding:1.5rem 2rem;border:3px solid var(--sun);border-radius:24px;background:#16082b;font-variant-numeric:tabular-nums}}
 @media(max-width:600px){.stalls div:nth-child(n+3){display:none}}
+header>.button{margin-top:1.5rem}
+#countdown{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.9rem;text-align:center}
+#countdown small{width:100%;font-size:1.1rem}
+#countdown span{min-width:4.5rem;padding:.5rem;border-radius:14px;background:#16082b;border:2px solid var(--sun)}
+#countdown strong{display:block;font-size:2rem;line-height:1.2;font-variant-numeric:tabular-nums}
+@media(min-width:900px){header #countdown{right:6vw;top:12rem;padding:0;border:0;background:none;font-size:.9rem;justify-content:center;width:22rem}}
+@media(min-width:800px) and (max-width:899px){header #countdown{position:static;margin:1rem 0 0;padding:0;border:0;background:none;font-size:.9rem}}
