@@ -100,3 +100,5 @@ section:has(details)>:is(h1,h2,ul){grid-column:1/-1}
 section:has(details) ul{grid-template-columns:repeat(3,1fr)}
 @media(max-width:899px){section:has(details) ul{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){section:has(details) ul{grid-template-columns:1fr}}
+#top{position:fixed;right:1.2rem;bottom:1.2rem;z-index:30;background:var(--sun);color:var(--navy);padding:.8rem 1.3rem;box-shadow:0 4px 18px #0008}
+#top[hidden]{display:none}
