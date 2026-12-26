@@ -85,3 +85,5 @@ summary{padding:1rem 1.2rem}
 details p{margin:0;padding:0 1.2rem 1rem}
 li{transition:transform .2s,box-shadow .2s,background .2s}
 li:hover{transform:translateY(-8px);background:#3d1870;box-shadow:0 10px 30px #ff3cac66}
+section:has(.tools){max-width:none}
+section:has(.tools) ul{grid-template-columns:repeat(auto-fill,minmax(min(16rem,100%),1fr))}
