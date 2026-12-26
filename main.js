@@ -7,3 +7,21 @@ function tick(){
   document.getElementById('countdown').textContent=s<0?'We are open right now!':`${Math.floor(s/86400)}d ${Math.floor(s/3600)%24}h ${Math.floor(s/60)%60}m ${s%60}s to go`;
 }
 tick();setInterval(tick,1000);
+
+const sky=document.querySelector('header');
+function firework(x,y){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const colour=['#ff3cac','#c6ff3d','#ff9f43','#f5eeff'][Math.floor(Math.random()*4)];
+  for(let i=0;i<30;i++){
+    const d=document.createElement('span');
+    d.style.cssText=`position:absolute;left:${x}px;top:${y}px;width:6px;height:6px;border-radius:50%;background:${colour};pointer-events:none`;
+    sky.append(d);
+    const a=i/30*Math.PI*2,r=60+Math.random()*80;
+    d.animate([{transform:'none',opacity:1},{transform:`translate(${Math.cos(a)*r}px,${Math.sin(a)*r+40}px)`,opacity:0}],{duration:1200,easing:'ease-out',fill:'forwards'}).onfinish=()=>d.remove();
+  }
+}
+sky.addEventListener('click',e=>{
+  const box=sky.getBoundingClientRect();
+  firework(e.clientX-box.left,e.clientY-box.top);
+});
+[.6,.75,.85].forEach((x,i)=>setTimeout(()=>firework(sky.clientWidth*x,150+i%2*120),500+i*450));
