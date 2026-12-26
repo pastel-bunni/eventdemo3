@@ -8,8 +8,7 @@ nav{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;padding:.8rem 5vw}
 nav a{text-decoration:none}
 .logo{margin-right:auto;color:var(--sun);font:1.5rem "Bagel Fat One",cursive}
 header{position:relative;flex:1;min-height:80vh;padding:5rem 5vw;background:#2b0f4e;font-weight:700}
-header>:not(.lights,.lantern,.moon){position:relative}
-header .moon{position:absolute;right:8vw;top:4rem;width:min(35vw,300px);aspect-ratio:1;border-radius:50%;background:var(--sun);opacity:.9}
+header>:not(.lights,.stalls){position:relative}
 h1,header p{text-shadow:0 2px 8px #16082b}
 #countdown{font-size:1.6rem;margin:1rem 0 1.5rem}
 .button{display:inline-block;padding:.8rem 1.6rem;border-radius:99px;background:var(--sun);color:var(--navy);text-decoration:none}
@@ -23,10 +22,12 @@ nav{border-bottom:2px solid var(--coral)}
 .lights i{width:18px;height:26px;border-radius:50%;background:var(--sun);box-shadow:0 0 22px 4px var(--sun);transform-origin:50% -14px;margin-top:10px;animation:swing 2s ease-in-out infinite alternate}
 .lights i:nth-child(even){background:var(--coral);box-shadow:0 0 22px 4px var(--coral);animation-delay:-1s}
 @keyframes swing{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
-.lantern{position:absolute;bottom:2rem;width:46px;height:60px;border-radius:45%;background:#ff9f43;box-shadow:0 0 40px 10px #ff9f4388;animation:float 6s ease-in-out infinite alternate}
-@keyframes float{to{transform:translateY(-90px)}}
 li{padding:1.2rem;border-radius:20px;background:#2b0f4e;border:3px solid var(--coral);transition:transform .2s}
 li:nth-child(3n+2){border-color:var(--sun)}
 li:nth-child(3n){border-color:#ff9f43}
 li:hover{transform:rotate(-3deg) scale(1.05)}
-@media(prefers-reduced-motion:reduce){.lights i,.lantern{animation:none}}
+@media(prefers-reduced-motion:reduce){.lights i,header{padding-bottom:13rem}
+.stalls{position:absolute;bottom:0;left:0;width:100%;height:10rem;display:flex;justify-content:space-around;gap:4vw;padding:0 4vw}
+.stalls div{flex:1;max-width:14rem;position:relative;background:linear-gradient(#ffd98a,#ff9f43) bottom/84% 65% no-repeat}
+.stalls div::before{content:"";position:absolute;top:0;left:0;right:0;height:45%;background:repeating-linear-gradient(90deg,var(--c) 0 20%,#f5eeff 20% 40%);clip-path:polygon(10% 0,90% 0,100% 75%,90% 100%,80% 75%,70% 100%,60% 75%,50% 100%,40% 75%,30% 100%,20% 75%,10% 100%,0 75%)}
+.stalls div::after{content:"";position:absolute;bottom:0;left:4%;right:4%;height:30%;background:#16082b;border-top:6px solid var(--c)}
