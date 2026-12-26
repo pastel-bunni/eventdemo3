@@ -80,3 +80,6 @@ h2{font:400 2.2rem "Bagel Fat One",cursive;margin:3rem 0 1rem;color:var(--coral)
 details{border:2px solid var(--sun);border-radius:16px;padding:.8rem 1.2rem;margin-bottom:.8rem}
 summary{cursor:pointer;font-weight:700}
 details p{margin-top:.5rem}
+details{padding:0}
+summary{padding:1rem 1.2rem}
+details p{margin:0;padding:0 1.2rem 1rem}
