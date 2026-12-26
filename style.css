@@ -91,3 +91,9 @@ nav{gap:.6rem}
 nav a{font-size:1.25rem;font-weight:700;padding:.5rem 1rem;border-radius:99px}
 nav a:not(.logo):hover{background:#3d1870}
 nav .logo{font-size:1.9rem;font-weight:400;padding-left:0}
+section:has(details){max-width:none}
+section:has(details) ul{grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr))}
+@media(min-width:900px){
+section:has(details){display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem;align-content:start}
+section:has(details)>:is(h1,h2,ul){grid-column:1/-1}
+}
