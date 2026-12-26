@@ -43,8 +43,6 @@ li{animation:rise linear both;animation-timeline:view();animation-range:entry 0%
 .tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
 button{font:700 1rem Figtree,sans-serif;padding:.5rem 1.1rem;border-radius:99px;border:2px solid var(--sun);background:none;color:var(--foam);cursor:pointer}
 button[aria-pressed=true]{background:var(--sun);color:var(--navy)}
-#result{min-height:2rem;color:var(--sun);font-weight:700}
-li.picked{background:#5a1f8f;box-shadow:0 0 30px var(--sun)}
 header{padding-bottom:16rem}
 .stalls div{flex:1;max-width:15rem;position:relative;border:solid #c9955c;border-width:0 8px}
 .stalls div::before{content:"";position:absolute;top:0;left:-18px;right:-18px;height:3rem;border-radius:14px 14px 0 0;background:radial-gradient(circle at 50% 0,var(--c) 70%,#0000 72%) 0 100%/20% 1.4rem repeat-x,linear-gradient(var(--c),var(--c)) top/100% calc(100% - .7rem) no-repeat}
@@ -60,3 +58,9 @@ header>.button{margin-top:1.5rem}
 #countdown strong{display:block;font-size:2rem;line-height:1.2;font-variant-numeric:tabular-nums}
 @media(min-width:900px){header #countdown{right:6vw;top:12rem;padding:0;border:0;background:none;font-size:.9rem;justify-content:center;width:22rem}}
 @media(min-width:800px) and (max-width:899px){header #countdown{position:static;margin:1rem 0 0;padding:0;border:0;background:none;font-size:.9rem}}
+@media(min-width:1100px){
+header #countdown{left:34%;right:2vw;width:auto;top:11rem;gap:1.2rem;justify-content:center}
+#countdown small{font-size:1.8rem}
+#countdown span{min-width:8rem;padding:1rem;font-size:1.1rem;border-width:3px;border-radius:22px}
+#countdown strong{font-size:4rem}
+}
