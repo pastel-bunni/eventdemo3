@@ -15,3 +15,11 @@ const random=()=>firework(innerWidth*(.55+Math.random()*.4),100+Math.random()*in
 [500,950,1400].forEach(t=>setTimeout(random,t));
 setInterval(random,2500);
 addEventListener('click',e=>{if(!e.target.closest('a,button,summary'))firework(e.clientX,e.clientY)});
+
+const up=document.createElement('button');
+up.id='top';
+up.textContent='↑ Top';
+up.hidden=true;
+document.body.append(up);
+up.onclick=()=>scrollTo({top:0,behavior:still?'auto':'smooth'});
+addEventListener('scroll',()=>up.hidden=scrollY<300,{passive:true});
