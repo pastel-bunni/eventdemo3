@@ -28,10 +28,7 @@ li:nth-child(3n){border-color:#ff9f43}
 li:hover{transform:rotate(-3deg) scale(1.05)}
 @media(prefers-reduced-motion:reduce){.lights i{animation:none}}
 header{padding-bottom:13rem}
-.stalls{position:absolute;bottom:0;left:0;width:100%;height:10rem;display:flex;justify-content:space-around;gap:4vw;padding:0 4vw}
-.stalls div{flex:1;max-width:14rem;position:relative;background:linear-gradient(#ffd98a,#ff9f43) bottom/84% 65% no-repeat}
-.stalls div::before{content:"";position:absolute;top:0;left:0;right:0;height:45%;background:repeating-linear-gradient(90deg,var(--c) 0 20%,#f5eeff 20% 40%);clip-path:polygon(10% 0,90% 0,100% 75%,90% 100%,80% 75%,70% 100%,60% 75%,50% 100%,40% 75%,30% 100%,20% 75%,10% 100%,0 75%)}
-.stalls div::after{content:"";position:absolute;bottom:0;left:4%;right:4%;height:30%;background:#16082b;border-top:6px solid var(--c)}
+.stalls{position:absolute;bottom:0;left:0;width:100%;height:12rem;display:flex;justify-content:space-around;gap:4vw;padding:0 4vw}
 @media(prefers-reduced-motion:no-preference){
 @view-transition{navigation:auto}
 header>:not(.lights,.stalls),section>h1,section>p,li{animation:rise .7s ease-out backwards}
@@ -48,3 +45,11 @@ button{font:700 1rem Figtree,sans-serif;padding:.5rem 1.1rem;border-radius:99px;
 button[aria-pressed=true]{background:var(--sun);color:var(--navy)}
 #result{min-height:2rem;color:var(--sun);font-weight:700}
 li.picked{background:#5a1f8f;box-shadow:0 0 30px var(--sun)}
+header{padding-bottom:16rem}
+.stalls div{flex:1;max-width:15rem;position:relative;border:solid #c9955c;border-width:0 8px}
+.stalls div::before{content:"";position:absolute;top:0;left:-18px;right:-18px;height:3rem;border-radius:14px 14px 0 0;background:radial-gradient(circle at 50% 0,var(--c) 70%,#0000 72%) 0 100%/20% 1.4rem repeat-x,linear-gradient(var(--c),var(--c)) top/100% calc(100% - .7rem) no-repeat}
+.stalls div::after{content:"";position:absolute;bottom:0;left:-14px;right:-14px;height:3.5rem;background:repeating-linear-gradient(90deg,#8a5a3b 0 22px,#754a30 22px 24px);border-top:8px solid #c9955c}
+.stalls b{position:absolute;top:3.6rem;left:50%;translate:-50%;background:#f5eeff;color:#16082b;font-size:1.1rem;padding:0 .8rem;border-radius:6px;white-space:nowrap}
+.stalls span{position:absolute;bottom:3.4rem;width:100%;text-align:center;font-size:1.7rem;line-height:1.2;white-space:nowrap;overflow:hidden}
+@media(min-width:800px){header #countdown{position:absolute;right:8vw;top:13rem;margin:0;font-size:2.6rem;padding:1.5rem 2rem;border:3px solid var(--sun);border-radius:24px;background:#16082b;font-variant-numeric:tabular-nums}}
+@media(max-width:600px){.stalls div:nth-child(n+3){display:none}}
